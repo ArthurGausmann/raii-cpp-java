@@ -1,0 +1,16 @@
+# Compilação
+cpp/build/
+java/out/
+*.class
+*.o
+
+# Saídas geradas pelos testes
+tests/saidas/
+
+# Pacotes gerados
+overleaf.zip
+pacote-validacao.zip
+
+# Editores
+.vscode/
+.idea/
